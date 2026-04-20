@@ -19,3 +19,11 @@ export interface Profile {
   full_name: string | null
   created_at: string
 }
+
+export interface TaskFormData {
+  title: string
+  description: string
+  status: TaskStatus
+  priority: TaskPriority
+  due_date: string
+}
